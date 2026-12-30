@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0048-rotate-image) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/2149-rearrange-array-elements-by-sign) |
+| [0169-majority-element](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0169-majority-element) |
 ## Math
 |  |
 | ------- |
@@ -22,4 +23,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/2149-rearrange-array-elements-by-sign) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0169-majority-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
