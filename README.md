@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0169-majority-element) |
 | [0001-two-sum](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0073-set-matrix-zeroes) |
+| [0015-3sum](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0015-3sum) |
 ## Math
 |  |
 | ------- |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/2149-rearrange-array-elements-by-sign) |
+| [0015-3sum](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0015-3sum) |
 ## Simulation
 |  |
 | ------- |
@@ -40,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0169-majority-element) |
+| [0015-3sum](https://github.com/18-abhishek/Strivers-A2Z-DSA-Sheet/tree/master/0015-3sum) |
 ## Counting
 |  |
 | ------- |
